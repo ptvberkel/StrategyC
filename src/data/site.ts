@@ -13,7 +13,7 @@ export const site = {
   kvk: "86338501",
   btw: "NL004232188B50", // btw-identificatienummer (Pauline, 5-11)
   email: "pauline@strategyc.nl", // v9 §4 [PAULINE: controleren]
-  telefoon: "06 22 91 84 71", // v9 §4 [PAULINE: controleren]
+  telefoon: "", // bewust leeg: geen telefoonnummer op de site (Piet, 26-11); invullen toont het weer in footer en contactblok
   linkedin: "https://www.linkedin.com/in/pauline-kamphuis-a0262a/", // v9 §4 [PAULINE: controleren]
   boekTitel: "In 10 stappen succesvol transformeren",
   boekJaar: "2022",
